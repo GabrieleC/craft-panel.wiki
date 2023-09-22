@@ -1,1 +1,1 @@
-Welcome to the craft-panel wiki!
+The aim of this project is to create a software to easily manage Minecraft servers. Using the software users should be able to create, configure and control Minecraft servers at their own preference.
